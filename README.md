@@ -57,10 +57,13 @@ Rute yang tidak terdaftar menampilkan halaman 404.
 
 ## Langkah Praktikum
 1. Menguji `include` dan `require`.
+   
     menggunakan 'include'
+   
      ![Tampilan Halaman Web](modular/1.jpg)
    
     menggunakan 'require'
+   
       ![Tampilan Halaman Web](modular/1a.jpg)
    
 2. Membuat template `header.php` dan `footer.php`.
@@ -75,7 +78,7 @@ Rute yang tidak terdaftar menampilkan halaman 404.
     ![Tampilan Halaman Web](modular/3.jpg)
    ![Tampilan Halaman Web](modular/3a.jpg)
    
-4. Membuat function dan memindahkannya ke `helpers/functions.php`.
+3. Membuat function dan memindahkannya ke `helpers/functions.php`.
    
    Membuat function dengan nama file helpels.php
    
@@ -91,11 +94,11 @@ Rute yang tidak terdaftar menampilkan halaman 404.
    ![Tampilan Halaman Web](modular/4d.jpg)
    ![Tampilan Halaman Web](modular/4f.jpg)
    
-6. Menyusun struktur direktori modular.
+4. Menyusun struktur direktori modular.
    
    ![Tampilan Halaman Web](modular/5.jpg)
    
-7. Membuat router dengan whitelist dan halaman 404.
+5. Membuat router dengan whitelist dan halaman 404.
    
    ![Tampilan Halaman Web](modular/6.jpg)
    ![Tampilan Halaman Web](modular/6a.jpg)
