@@ -78,20 +78,25 @@ Rute yang tidak terdaftar menampilkan halaman 404.
 4. Membuat function dan memindahkannya ke `helpers/functions.php`.
    
    Membuat function dengan nama file helpels.php
+   
      ![Tampilan Halaman Web](modular/4.jpg)
    
    meletakkan dan memanggil  function  kedalam  file home.php
+   
    ![Tampilan Halaman Web](modular/4a.jpg)
    ![Tampilan Halaman Web](modular/4s.jpg)
    
    setelah itu ditambahkan lagi ke halaman ke-2 pada file about.php
+   
    ![Tampilan Halaman Web](modular/4d.jpg)
    ![Tampilan Halaman Web](modular/4f.jpg)
    
-5. Menyusun struktur direktori modular.
+6. Menyusun struktur direktori modular.
+   
    ![Tampilan Halaman Web](modular/5.jpg)
    
-6. Membuat router dengan whitelist dan halaman 404.
+7. Membuat router dengan whitelist dan halaman 404.
+   
    ![Tampilan Halaman Web](modular/6.jpg)
    ![Tampilan Halaman Web](modular/6a.jpg)
    
