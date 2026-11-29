@@ -1,4 +1,6 @@
 # Lab9Web - PHP Modular
+Nama  :  CHOIRUL MAJID
+NIM   :  312510174
 
 Praktikum 9 Pemrograman Web: modularisasi program PHP menggunakan template, function, struktur direktori, dan routing sederhana.
 
