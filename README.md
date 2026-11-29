@@ -57,18 +57,41 @@ Rute yang tidak terdaftar menampilkan halaman 404.
 
 ## Langkah Praktikum
 1. Menguji `include` dan `require`.
+    menggunakan 'include'
      ![Tampilan Halaman Web](modular/1.jpg)
    
-3. Membuat template `header.php` dan `footer.php`.
-4. Membuat function dan memindahkannya ke `helpers/functions.php`.
-5. Menyusun struktur direktori modular.
-6. Membuat router dengan whitelist dan halaman 404.
-7. Refactoring aplikasi CRUD ke struktur modular.
+    menggunakan 'require'
+      ![Tampilan Halaman Web](modular/1a.jpg)
+   
+2. Membuat template `header.php` dan `footer.php`.
+   
+   template header.php
+    ![Tampilan Halaman Web](modular/2.jpg)
+    ![Tampilan Halaman Web](modular/2a.jpg)
+   
+   template footer.php
+    ![Tampilan Halaman Web](modular/3.jpg)
+   ![Tampilan Halaman Web](modular/3a.jpg)
+   
+3. Membuat function dan memindahkannya ke `helpers/functions.php`.
+   
+   Membuat function dengan nama file helpels.php
+     ![Tampilan Halaman Web](modular/4.jpg)
+   
+   meletakkan dan memanggil  function  kedalam  file home.php
+   ![Tampilan Halaman Web](modular/4a.jpg)
+   ![Tampilan Halaman Web](modular/4s.jpg)
+   
+   setelah itu ditambahkan lagi ke halaman ke-2 pada file about.php
+   ![Tampilan Halaman Web](modular/4d.jpg)
+   ![Tampilan Halaman Web](modular/4f.jpg)
+   
+4. Menyusun struktur direktori modular.
+   ![Tampilan Halaman Web](modular/5.jpg)
+   
+5. Membuat router dengan whitelist dan halaman 404.
+   ![Tampilan Halaman Web](modular/6.jpg)
+   ![Tampilan Halaman Web](modular/6a.jpg)
+   
 
-## Kendala dan Solusi
-| Kendala | Solusi |
-|---------|--------|
-| (isi kendala yang ditemukan) | (isi cara mengatasinya) |
 
-## Screenshot
-Tambahkan screenshot struktur direktori, template, function, routing, dan hasil pengujian CRUD.
