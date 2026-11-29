@@ -66,14 +66,16 @@ Rute yang tidak terdaftar menampilkan halaman 404.
 2. Membuat template `header.php` dan `footer.php`.
    
    template header.php
+   
     ![Tampilan Halaman Web](modular/2.jpg)
     ![Tampilan Halaman Web](modular/2a.jpg)
    
    template footer.php
+   
     ![Tampilan Halaman Web](modular/3.jpg)
    ![Tampilan Halaman Web](modular/3a.jpg)
    
-3. Membuat function dan memindahkannya ke `helpers/functions.php`.
+4. Membuat function dan memindahkannya ke `helpers/functions.php`.
    
    Membuat function dengan nama file helpels.php
      ![Tampilan Halaman Web](modular/4.jpg)
@@ -86,10 +88,10 @@ Rute yang tidak terdaftar menampilkan halaman 404.
    ![Tampilan Halaman Web](modular/4d.jpg)
    ![Tampilan Halaman Web](modular/4f.jpg)
    
-4. Menyusun struktur direktori modular.
+5. Menyusun struktur direktori modular.
    ![Tampilan Halaman Web](modular/5.jpg)
    
-5. Membuat router dengan whitelist dan halaman 404.
+6. Membuat router dengan whitelist dan halaman 404.
    ![Tampilan Halaman Web](modular/6.jpg)
    ![Tampilan Halaman Web](modular/6a.jpg)
    
