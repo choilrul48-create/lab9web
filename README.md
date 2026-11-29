@@ -83,7 +83,7 @@ Rute yang tidak terdaftar menampilkan halaman 404.
    
    meletakkan dan memanggil  function  kedalam  file home.php
    
-   ![Tampilan Halaman Web](modular/4a.jpg)
+   ![Tampilan Halaman Web](modular/4b.jpg)
    ![Tampilan Halaman Web](modular/4s.jpg)
    
    setelah itu ditambahkan lagi ke halaman ke-2 pada file about.php
